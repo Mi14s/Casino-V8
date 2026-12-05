@@ -2,6 +2,8 @@ import random
 from account import ask_for_bet
 from games.coin_flip import play_coin_flip
 from games.higher_lower import play_higher_lower
+from games.rps import play_rps
+
 balance = 1000
 while True:
     print("---------------------") 
@@ -36,7 +38,7 @@ while True:
     elif choice == "2":
         balance = play_higher_lower(balance)
     elif choice == "3":
-        bet = ask_for_bet(balance)
+        balance = play_rps(balance)
     elif choice == "4":
         bet = ask_for_bet(balance)
     elif choice == "5":
