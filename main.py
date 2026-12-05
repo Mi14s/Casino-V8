@@ -1,4 +1,7 @@
 import random
+from account import ask_for_bet
+
+balance = 1000
 while True:
     print("---------------------") 
     print("WELCOME TO CASINO-V8")
@@ -10,6 +13,9 @@ while True:
     print("4 - Mines")
     print("5 - Blackjack")
     print("q - Quit")
+    print("---------------------")
+    print("Your current balance is: $" + str(balance))
+    print("---------------------")
     choice = input("Enter your game of choice here: ").strip().lower()
     if choice == "q":
         leavemessage = random.randint(1,4)
@@ -25,14 +31,14 @@ while True:
         print("---------------------")
         break
     elif choice == "1":
-        print("Coming Soon!")
+        ask_for_bet(balance)
     elif choice == "2":
-        print("Coming Soon!")
+        ask_for_bet(balance)
     elif choice == "3":
-        print("Coming Soon!")
+        ask_for_bet(balance)
     elif choice == "4":
-        print("Coming Soon!")
+        ask_for_bet(balance)
     elif choice == "5":
-        print("Coming Soon!")
+        ask_for_bet(balance)
     else:
         print("Thats not an option!")
