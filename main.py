@@ -31,14 +31,14 @@ while True:
         print("---------------------")
         break
     elif choice == "1":
-        ask_for_bet(balance)
+        bet = ask_for_bet(balance)
     elif choice == "2":
-        ask_for_bet(balance)
+        bet = ask_for_bet(balance)
     elif choice == "3":
-        ask_for_bet(balance)
+        bet = ask_for_bet(balance)
     elif choice == "4":
-        ask_for_bet(balance)
+        bet = ask_for_bet(balance)
     elif choice == "5":
-        ask_for_bet(balance)
+        bet = ask_for_bet(balance)
     else:
         print("Thats not an option!")
