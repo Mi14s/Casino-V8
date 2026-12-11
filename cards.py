@@ -17,4 +17,4 @@ def make_deck():
     random.shuffle(cards)
     return cards
 if __name__ == "__main__":
-    print(len(make_deck()))
+    print(len(make_deck())) # should print 52 :)
