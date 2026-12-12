@@ -3,9 +3,16 @@ from account import ask_for_bet
 from games.coin_flip import play_coin_flip
 from games.higher_lower import play_higher_lower
 from games.rps import play_rps
+from cards import make_deck
+from games.blackjack import blackjack
 
 balance = 1000
 while True:
+    try:
+        if len(deck) < 15:
+            deck = make_deck()
+    except NameError:
+        deck = make_deck()
     print("---------------------") 
     print("WELCOME TO CASINO-V8")
     print("by mi14s")
@@ -40,8 +47,8 @@ while True:
     elif choice == "3":
         balance = play_rps(balance)
     elif choice == "4":
-        bet = ask_for_bet(balance)
+        pass
     elif choice == "5":
-        bet = ask_for_bet(balance)
+        balance = blackjack(balance, deck)
     else:
         print("Thats not an option!")
