@@ -19,7 +19,7 @@ def blackjack(balance, deck):
                 playerprint += " - "
                 playerprint += player[i]
             playerprint += ("   Total: " + str(hand_value(player)))
-            dealerprint = ""
+            dealerprint = "Dealer's Hand: " + dealer[0]
             for i in range(len(dealer) - 1):
                 i += 1
                 dealerprint += " - "
