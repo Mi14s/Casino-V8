@@ -69,7 +69,7 @@ while True:
         print("|                                |")
         print(" -------------------------------- ")
         time.sleep(2)
-    if choice == "6":
+    elif choice == "6":
         balance = work(balance)
     elif choice == "1":
         balance = play_coin_flip(balance)
