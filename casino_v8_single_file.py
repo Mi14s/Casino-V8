@@ -1,6 +1,7 @@
 import random
 import time
 
+# cards.py
 def make_deck():
     cards = []
     for number in range(1, 14):
@@ -34,6 +35,7 @@ def hand_value(hand):
         total += 10
     return(total)
 
+# account.py
 def ask_for_bet(balance, game):
     while True:
         print("\033[2J\033[3J\033[H", end="")
@@ -181,6 +183,7 @@ def ask_for_bet(balance, game):
                 print(" -------------------------------- ")
                 time.sleep(1)
 
+# games/coin_flip.py
 def play_coin_flip(balance):
     bet = ask_for_bet(balance, "1")
     while True:
@@ -361,6 +364,7 @@ def play_coin_flip(balance):
             print(" -------------------------------- ")
             time.sleep(1.5)
 
+# games/higher_lower.py
 def play_higher_lower(balance):
     bet = ask_for_bet(balance, "2")
     while True:
@@ -581,6 +585,7 @@ def play_higher_lower(balance):
             balance -= bet
         return balance
 
+# games/rps.py
 def play_rps(balance):
     bet = ask_for_bet(balance, "3")
     while True:
@@ -846,6 +851,7 @@ def play_rps(balance):
             time.sleep(1)
             return balance - bet
 
+# games/blackjack.py
 def blackjack(balance, deck):
     bet = ask_for_bet(balance, "5")
     wronginput = False
@@ -1151,6 +1157,7 @@ def blackjack(balance, deck):
                 else:
                     wronginput = True
 
+# games/work.py
 def work(balance):
     earnt = 0
     while True:
@@ -1185,6 +1192,7 @@ def work(balance):
         earnt+=1
         time.sleep(0.1)
 
+# main.py
 balance = 100
 while True:
     print("\033[2J\033[3J\033[H", end="")
