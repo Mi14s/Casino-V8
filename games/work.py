@@ -31,4 +31,3 @@ def work(balance):
         if variablethatdoesntmatter == "q":
             return(balance+earnt)
         earnt+=1
-        time.sleep(0.1)
